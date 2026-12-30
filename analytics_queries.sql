@@ -1,5 +1,5 @@
--- Data Engineering Assignment 1 — analytics queries
--- Representative answers covering the advanced SQL the brief lists: aggregation,
+-- Online shop: analytics queries
+-- Eight business questions answered with aggregation,
 -- joins, subqueries, CTEs, window functions. SQLite dialect.
 -- Revenue of a line item = products.price * order_items.quantity.
 

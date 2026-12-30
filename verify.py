@@ -1,7 +1,7 @@
 """
 Verifier for Data Engineering Assignment 1 (SQL analytics).
 Loads the schema + seed into an in-memory SQLite DB, runs the analytics queries,
-and checks the numbers by hand. Run:  python data-engineering/sql/verify.py
+and checks the numbers by hand. Run:  python verify.py
 (pytest-compatible: functions named test_* with asserts.)
 """
 
